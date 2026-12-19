@@ -1,6 +1,6 @@
 buildscript {
     repositories {
-        google()
+        maven { url 'https://google.com' }
         mavenCentral()
     }
     dependencies {
@@ -10,7 +10,7 @@ buildscript {
 
 allprojects {
     repositories {
-        google()
+        maven { url 'https://google.com' }
         mavenCentral()
     }
 }
